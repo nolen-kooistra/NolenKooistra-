@@ -179,16 +179,51 @@
       text-align: center;
     }
 
+    .document-section,
     .blog-section {
       margin-top: 2rem;
       padding: 2rem;
     }
 
+    .document-section {
+      background: var(--surface);
+      border-radius: 0.5rem;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+      max-width: 900px;
+      margin: 2rem auto 0;
+      text-align: center;
+    }
+
+    .document-section h3,
     .blog-section h3 {
       color: var(--red-dark);
       margin-bottom: 1rem;
       text-align: center;
       font-size: 2rem;
+    }
+
+    .document-viewer {
+      width: 100%;
+      height: 650px;
+      border: 1px solid #ddd;
+      border-radius: 0.75rem;
+      background: #f5f5f5;
+    }
+
+    .document-link {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.65rem 1rem;
+      border-radius: 0.35rem;
+      background: var(--red);
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .document-link:hover,
+    .document-link:focus-visible {
+      background: var(--red-dark);
     }
 
     .blog-space {
@@ -277,6 +312,10 @@
       .pdf-viewer {
         height: 360px;
       }
+
+      .document-viewer {
+        height: 500px;
+      }
     }
   </style>
 </head>
@@ -320,6 +359,23 @@
           <button class="carousel-btn" type="button" aria-label="Next slide" data-direction="next">&#10095;</button>
         </div>
       </div>
+    </section>
+
+    <section class="document-section" aria-labelledby="final-document-heading">
+      <h3 id="final-document-heading">Project 1 Final Proposal and Annotated Bibliography</h3>
+      <iframe
+        class="document-viewer"
+        src="Project%201%20Final%20Proposal%20and%20Annotated%20Bibliography.pdf#page=1"
+        title="Project 1 Final Proposal and Annotated Bibliography"
+      ></iframe>
+      <a
+        class="document-link"
+        href="Project%201%20Final%20Proposal%20and%20Annotated%20Bibliography.pdf"
+        target="_blank"
+        rel="noopener"
+      >
+        Open PDF
+      </a>
     </section>
 
     <section class="blog-section" aria-labelledby="blog-heading">
